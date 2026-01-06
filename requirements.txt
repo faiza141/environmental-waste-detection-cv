@@ -1,0 +1,8 @@
+torch==2.0.1
+torchvision==0.15.2
+numpy==1.24.4
+matplotlib
+seaborn
+scikit-learn
+jupyter
+Pillow

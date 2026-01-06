@@ -1,0 +1,5 @@
+ai_env/
+data/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
